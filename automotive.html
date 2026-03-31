@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Automotive Plastic Parts Manufacturing — Clips, Trim &amp; Brackets | Polymers.pk</title>
+  <meta name="description" content="Precision injection moulded automotive plastic components — interior trim, clips, fasteners, brackets, and housing parts. Supplying Tier-1 and Tier-2 vendors in Pakistan's automotive supply chain." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Automotive-specific extras */
+    .product-showcase { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .product-card {
+      background:var(--white); border:1.5px solid var(--border);
+      border-radius:var(--radius); overflow:hidden;
+      transition:transform .2s, box-shadow .2s;
+    }
+    .product-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-lg); }
+    .product-card-img {
+      height:180px; background:linear-gradient(135deg,var(--bg2) 0%,var(--border) 100%);
+      display:flex; align-items:center; justify-content:center;
+      font-size:3rem; border-bottom:1px solid var(--border);
+    }
+    .product-card-body { padding:20px; }
+    .product-card-body h4 { color:var(--navy); margin-bottom:8px; }
+    .product-card-body p  { font-size:.875rem; }
+
+    .material-detail-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .material-detail-card {
+      background:var(--bg); border:1.5px solid var(--border); border-radius:10px; padding:20px;
+    }
+    .material-detail-card .mat-tag {
+      display:inline-block; background:var(--navy); color:var(--white);
+      font-size:.7rem; font-weight:700; letter-spacing:.06em; padding:3px 9px; border-radius:4px; margin-bottom:10px;
+    }
+    .material-detail-card h4 { color:var(--navy); margin-bottom:8px; font-size:.95rem; }
+
+    .client-feature {
+      background:linear-gradient(135deg,var(--navy) 0%,#243B55 100%);
+      border-radius:var(--radius); padding:48px; color:var(--white);
+      display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;
+    }
+    .client-feature h2 { color:var(--white); margin-bottom:16px; }
+    .client-feature p  { color:rgba(255,255,255,.75); }
+    .client-chips      { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .client-chip {
+      background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2);
+      color:var(--white); font-size:.82rem; font-weight:600; padding:6px 14px; border-radius:100px;
+    }
+    .client-stat-col    { display:flex; flex-direction:column; gap:20px; }
+    .client-stat {
+      background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12);
+      border-radius:10px; padding:24px;
+    }
+    .client-stat .num  { font-size:2rem; font-weight:800; color:var(--amber); }
+    .client-stat .lbl  { font-size:.8rem; color:rgba(255,255,255,.6); margin-top:4px; }
+
+    .spec-table { width:100%; border-collapse:collapse; }
+    .spec-table td { padding:12px 16px; border-bottom:1px solid var(--border); font-size:.9rem; }
+    .spec-table tr:last-child td { border-bottom:none; }
+    .spec-table td:first-child { font-weight:600; color:var(--navy); width:40%; }
+    .spec-table tr:nth-child(even) td { background:var(--bg); }
+
+    .tolerance-badge {
+      display:inline-block; background:rgba(245,158,11,.12); border:1px solid rgba(245,158,11,.3);
+      color:#92650a; font-size:.78rem; font-weight:700; padding:3px 10px; border-radius:4px; margin-left:8px;
+    }
+
+    @media(max-width:768px){
+      .product-showcase { grid-template-columns:1fr 1fr; }
+      .client-feature { grid-template-columns:1fr; padding:32px; }
+      .material-detail-grid { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-mark">⬡</span>
+      <span class="logo-text">polymers<span class="logo-dot">.pk</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="nav-item-dropdown">
+        <button class="nav-parent active" aria-haspopup="true">
+          Manufacturing Expertise
+          <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <ul class="nav-dropdown">
+          <li><a href="footwear.html">
+            <span class="nav-dropdown-icon">👟</span>
+            <span class="nav-dropdown-label"><strong>Footwear</strong><span>Soles, heels &amp; components</span></span>
+          </a></li>
+          <li><a href="automotive.html" class="active">
+            <span class="nav-dropdown-icon">🚗</span>
+            <span class="nav-dropdown-label"><strong>Automotive</strong><span>Clips, trims &amp; brackets</span></span>
+          </a></li>
+          <li><a href="fmcg.html">
+            <span class="nav-dropdown-icon">🧴</span>
+            <span class="nav-dropdown-label"><strong>FMCG</strong><span>Bottles, caps &amp; packaging</span></span>
+          </a></li>
+          <li><a href="custom-manufacturing.html">
+            <span class="nav-dropdown-icon">⚙️</span>
+            <span class="nav-dropdown-label"><strong>Custom Manufacturing</strong><span>Any bespoke requirement</span></span>
+          </a></li>
+        </ul>
+      </li>
+      <li><a href="engineering-services.html">Engineering Services</a></li>
+      <li><a href="polymer-trading.html">Polymer Trading</a></li>
+      <li class="nav-item-dropdown align-right">
+        <button class="nav-parent" aria-haspopup="true">
+          More
+          <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <ul class="nav-dropdown">
+          <li><a href="about.html">
+            <span class="nav-dropdown-icon">🏭</span>
+            <span class="nav-dropdown-label"><strong>About APPL</strong><span>Our story &amp; values</span></span>
+          </a></li>
+          <li><a href="privacy-policy.html">
+            <span class="nav-dropdown-icon">🔒</span>
+            <span class="nav-dropdown-label"><strong>Privacy Policy</strong><span>How we handle your data</span></span>
+          </a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>›</span>
+      <a href="#">Manufacturing Expertise</a> <span>›</span>
+      <span>Automotive</span>
+    </div>
+    <span class="section-label">Manufacturing Expertise</span>
+    <h1>Automotive Plastic<br>Component Manufacturing</h1>
+    <p>Precision injection moulded plastic parts for Pakistan's automotive supply chain — interior trim, structural clips, brackets, fasteners, and electrical housings, produced to the tight tolerances that OEM-adjacent production demands.</p>
+    <div style="margin-top:32px; display:flex; gap:14px; flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-primary">Request a Sample</a>
+      <a href="https://wa.me/923344381239?text=Hi%2C%20I%20am%20looking%20for%20automotive%20plastic%20parts%20and%20found%20you%20on%20polymers.pk" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
+    </div>
+    <div class="hero-trust" style="margin-top:32px;">
+      <span class="trust-item">✓ Tolerances to ±0.1 mm</span>
+      <span class="trust-item">✓ Multi-cavity tooling in-house</span>
+      <span class="trust-item">✓ ABS, PP, Nylon &amp; PC grades</span>
+      <span class="trust-item">✓ OEM supply chain ready</span>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO: WHY AUTOMOTIVE -->
+<section class="section section-white">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <span class="section-label">Our Automotive Expertise</span>
+        <h2 style="margin:12px 0 20px;">Precision Parts for a Demanding Industry</h2>
+        <p>The automotive sector sets the most exacting standards of any plastic manufacturing environment. Dimensional consistency, surface quality, heat resistance, and repeatability across thousands of identical parts — every requirement must be met every time. A clip that fails, a trim piece that creaks, a bracket that cracks under load: the cost of a non-conforming part in the automotive supply chain is far higher than its unit price.</p>
+        <p style="margin-top:14px;">APPL has built its capabilities with these demands in mind. Our in-house mould making means we control the root cause of dimensional accuracy from the tooling stage — not as an afterthought. Our materials knowledge covers the full range of engineering-grade polymers used in automotive applications, and our QC process checks each batch against drawing tolerances before despatch.</p>
+        <p style="margin-top:14px;">Whether you are a direct Tier-1 or Tier-2 vendor to Toyota, Honda Atlas, or Pak Suzuki, or a manufacturer building components for the aftermarket, APPL can produce consistently, at volume, and to the specification your customers require.</p>
+        <a href="contact.html" class="link-arrow" style="margin-top:16px; display:inline-flex;">Send us your drawing or specification →</a>
+      </div>
+      <div>
+        <div class="story-img-placeholder" style="aspect-ratio:4/3;">
+          <div class="img-icon">🚗</div>
+          <p>Automotive parts / factory photo<br><em style="font-size:.75rem;">Replace with real product photo</em></p>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px;">
+          <div class="stat-card">
+            <div class="stat-num">±0.1</div>
+            <div class="stat-label">mm dimensional tolerance</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">In-house moulds &amp; QC</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">Multi</div>
+            <div class="stat-label">-cavity tooling available</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">24h</div>
+            <div class="stat-label">Quote turnaround</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT RANGE -->
+<section class="section section-light">
+  <div class="container">
+    <span class="section-label">What We Make</span>
+    <h2 style="margin:12px 0 8px;">Automotive Plastic Products</h2>
+    <p style="margin-bottom:36px; max-width:640px;">From high-volume fasteners to complex trim assemblies, APPL produces a broad range of plastic automotive components — all engineered for fit, function, and appearance.</p>
+    <div class="product-showcase">
+
+      <div class="product-card">
+        <div class="product-card-img">🔩</div>
+        <div class="product-card-body">
+          <h4>Clips &amp; Fasteners</h4>
+          <p>Push-fit, snap-fit, and screw-boss clips for body panels, interior lining attachment, under-bonnet routing, and wire harness retention. Designed with the retention force and release torque your application requires.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">Nylon PA6/PA66</span>
+            <span class="tag">PP</span>
+            <span class="tag">POM Acetal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">🪟</div>
+        <div class="product-card-body">
+          <h4>Interior Trim Pieces</h4>
+          <p>Door panel inserts, pillar covers (A/B/C), glove box components, centre console parts, and dashboard subcomponents. Textured or smooth finish; colour-matched to cabin specifications across all major Pakistani OEM colour schemes.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">ABS</span>
+            <span class="tag">ABS+PC Blend</span>
+            <span class="tag">PP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">🔧</div>
+        <div class="product-card-body">
+          <h4>Brackets &amp; Supports</h4>
+          <p>Structural plastic brackets for battery tray supports, wiring loom guides, sensor mounts, and interior fixture anchors. Engineered for load-bearing performance while keeping weight minimal and cost manageable.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">GF-Nylon</span>
+            <span class="tag">GF-PP</span>
+            <span class="tag">ABS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">💡</div>
+        <div class="product-card-body">
+          <h4>Electrical &amp; Connector Housings</h4>
+          <p>Electrical connector bodies, fuse box components, relay housings, and switch bezels. Manufactured from flame-retardant grades with the dimensional precision that connector-fit requires. UL94 V-0 grades available.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">Nylon FR</span>
+            <span class="tag">ABS FR</span>
+            <span class="tag">PC</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">🏎️</div>
+        <div class="product-card-body">
+          <h4>Exterior &amp; Under-Bonnet Parts</h4>
+          <p>Grille inserts, bumper sub-components, underbody cladding, wheel arch liners, and under-hood heat shields. Materials selected for UV stability and the operating temperature range of each application.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">PP+EPDM</span>
+            <span class="tag">UV-Stable PP</span>
+            <span class="tag">Heat-Stable PA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">📦</div>
+        <div class="product-card-body">
+          <h4>Custom &amp; Drawing-to-Part</h4>
+          <p>Send us a 2D drawing, CAD file, or even a physical sample. Our engineering team will review your specification, advise on material selection and design-for-manufacturability, produce the mould in-house, and supply production quantities.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">Any Material</span>
+            <span class="tag">DFM Review Included</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SUPPLY CHAIN CONTEXT -->
+<section class="section section-white">
+  <div class="container">
+    <div class="client-feature">
+      <div>
+        <span class="section-label" style="color:rgba(255,255,255,.6);">Pakistan Automotive Supply Chain</span>
+        <h2>Supplying the OEM Ecosystem</h2>
+        <p>Pakistan's automotive industry — anchored by Toyota Indus, Honda Atlas, Pak Suzuki, and a growing base of new entrants — runs on a supply chain of Tier-1 and Tier-2 vendors who need reliable, specification-conforming plastic parts. APPL is positioned to serve this ecosystem directly.</p>
+        <p style="margin-top:14px;">Our facility at Kot Lakhpat, Lahore puts us within reach of the major auto industrial clusters. We understand PPAP documentation requirements, part submission processes, and the critical importance of zero-defect supply. Our in-house mould making and QC lab give you the confidence that what we ship matches what you approved at the sample stage.</p>
+        <div class="client-chips">
+          <span class="client-chip">Toyota Indus vendors</span>
+          <span class="client-chip">Honda Atlas vendors</span>
+          <span class="client-chip">Pak Suzuki vendors</span>
+          <span class="client-chip">Aftermarket manufacturers</span>
+          <span class="client-chip">EV assemblers</span>
+          <span class="client-chip">Auto parts importers</span>
+        </div>
+      </div>
+      <div class="client-stat-col">
+        <div class="client-stat">
+          <div class="num">±0.1mm</div>
+          <div class="lbl">Achievable dimensional tolerance on critical fit features</div>
+        </div>
+        <div class="client-stat">
+          <div class="num">In-House</div>
+          <div class="lbl">Mould making, colour compounding, QC — all under one roof</div>
+        </div>
+        <div class="client-stat">
+          <div class="num">DFM</div>
+          <div class="lbl">Design-for-manufacturability review on every new part enquiry</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section class="section section-light">
+  <div class="container">
+    <span class="section-label">Material Expertise</span>
+    <h2 style="margin:12px 0 8px;">Engineering Polymers for Automotive</h2>
+    <p style="margin-bottom:36px; max-width:640px;">The right material is as important as the right mould. Automotive applications span a wide range of thermal, mechanical, and aesthetic requirements — we have the material knowledge to match your specification precisely.</p>
+    <div class="material-detail-grid">
+
+      <div class="material-detail-card">
+        <span class="mat-tag">ABS</span>
+        <h4>Acrylonitrile Butadiene Styrene</h4>
+        <p>The workhorse of automotive interior plastics. ABS offers excellent impact resistance, a smooth paintable surface, dimensional stability, and ease of processing. Used for trim panels, bezels, dashboard components, and any part where appearance matters alongside strength. Available in standard, high-gloss, UV-stabilised, and flame-retardant grades.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag">ABS+PC</span>
+        <h4>ABS / Polycarbonate Blend</h4>
+        <p>When ABS alone is not enough. The PC component raises heat deflection temperature and dramatically improves impact resistance at low temperatures — critical for parts exposed to both engine heat and Pakistani winter cold. Used in structural trim components, instrument panel substrates, and connector housings where dimensional precision under heat is essential.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag">PA6 / PA66</span>
+        <h4>Nylon — Standard &amp; Glass-Filled</h4>
+        <p>The material of choice for clips, fasteners, and load-bearing mechanical parts. Excellent fatigue resistance and snap-fit performance in standard grades. Glass-filled Nylon (15–30% GF) provides significantly higher stiffness and strength-to-weight for brackets and structural supports. Heat-stable grades suitable for under-bonnet temperatures up to 120°C+.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag">PP / GF-PP</span>
+        <h4>Polypropylene — Standard &amp; Reinforced</h4>
+        <p>Cost-effective, lightweight, and chemical-resistant. Standard PP is used for fluid reservoir components, non-structural brackets, and interior liners. PP+EPDM rubber blends provide the impact resistance needed for bumper sub-components. Glass-filled PP delivers structural rigidity with less warpage risk than Nylon — useful for large, flat parts such as underbody cladding.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag">POM / Acetal</span>
+        <h4>Polyoxymethylene (Acetal)</h4>
+        <p>POM is the material for precision moving parts: gear components, clips requiring exact deflection properties, sliding mechanisms, and anything that must maintain its dimensions and low friction over thousands of operating cycles. Its natural lubricity makes it ideal for any automotive application involving movement against other plastic or metal surfaces.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag">PC</span>
+        <h4>Polycarbonate</h4>
+        <p>Outstanding optical clarity and impact resistance at a wide temperature range. Used in lighting bezels, lens covers, and indicator housings where transparency is required, and in structural components where the combination of heat resistance and toughness justifies the material cost. Available in standard, UV-stabilised, and flame-retardant grades.</p>
+      </div>
+
+    </div>
+    <p style="margin-top:24px; font-size:.875rem; color:var(--text-muted);">Custom compound colours are mixed in-house — colour matching to RAL, Pantone, or OEM colour codes available on request.</p>
+  </div>
+</section>
+
+<!-- IN-HOUSE ADVANTAGE -->
+<section class="section" style="background:var(--navy);">
+  <div class="container">
+    <span class="section-label" style="color:rgba(255,255,255,.5);">Why APPL</span>
+    <h2 style="color:var(--white); margin:12px 0 36px; max-width:560px;">The Advantages of Full In-House Control</h2>
+    <div class="diff-grid">
+
+      <div class="diff-card">
+        <div class="diff-icon">🏗️</div>
+        <h4>Mould Made Here</h4>
+        <p>Our mould shop produces tooling in-house, giving you direct control over lead times and the ability to iterate quickly on design changes. No waiting on third-party mould makers — no hidden delays.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">📐</div>
+        <h4>DFM at Enquiry Stage</h4>
+        <p>Before any tooling begins, our engineers review your part for wall thickness, draft angles, gate placement, and warpage risk. Problems fixed at the design stage cost nothing. Problems found in production are expensive.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">🎨</div>
+        <h4>Colour Compounding</h4>
+        <p>Interior trim must match. We mix masterbatch colour in-house and can match OEM-specified cabin colour codes, RAL references, or physical colour chips. Consistent batch-to-batch colour is part of our QC process.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">🔬</div>
+        <h4>QC Lab On-Site</h4>
+        <p>Dimensional inspection, hardness testing, and visual QC are conducted before any batch leaves the facility. Critical dimensions are checked against approved drawings. We despatch with confidence — not hope.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">⚡</div>
+        <h4>Fast Turnaround</h4>
+        <p>Because everything happens under one roof — design, tooling, moulding, QC — we compress lead times that would stretch across multiple suppliers. First samples in weeks, not months.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">🔄</div>
+        <h4>Repeat Order Reliability</h4>
+        <p>Automotive supply chains depend on consistency. We maintain mould records, approved material batches, and process parameters for every active part — ensuring the 10,000th part matches the first approved sample.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SPECIFICATIONS TABLE -->
+<section class="section section-white">
+  <div class="container">
+    <div class="two-col" style="align-items:start;">
+      <div>
+        <span class="section-label">Technical Specifications</span>
+        <h2 style="margin:12px 0 24px;">Production Capabilities</h2>
+        <table class="spec-table">
+          <tbody>
+            <tr>
+              <td>Dimensional Tolerance</td>
+              <td>±0.1 mm on critical features <span class="tolerance-badge">Standard</span></td>
+            </tr>
+            <tr>
+              <td>Shot Weight Range</td>
+              <td>1 g – 1,500 g per part</td>
+            </tr>
+            <tr>
+              <td>Machine Tonnage</td>
+              <td>50T – 650T clamping force</td>
+            </tr>
+            <tr>
+              <td>Minimum Order Quantity</td>
+              <td>500 pcs (prototype / first article)<br>5,000 pcs (production run)</td>
+            </tr>
+            <tr>
+              <td>Mould Lead Time</td>
+              <td>3–6 weeks (new single-cavity)<br>4–8 weeks (multi-cavity)</td>
+            </tr>
+            <tr>
+              <td>Production Lead Time</td>
+              <td>1–3 weeks (existing mould)</td>
+            </tr>
+            <tr>
+              <td>Surface Finish</td>
+              <td>As-moulded, textured (SPI/VDI grain), polished</td>
+            </tr>
+            <tr>
+              <td>Secondary Operations</td>
+              <td>Drilling, tapping, assembly, ultrasonic welding</td>
+            </tr>
+            <tr>
+              <td>Colour</td>
+              <td>Any — in-house masterbatch compounding</td>
+            </tr>
+            <tr>
+              <td>Documentation</td>
+              <td>Dimensional reports, material certs, batch traceability</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <span class="section-label">Process Overview</span>
+        <h2 style="margin:12px 0 24px;">From Drawing to Delivery</h2>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h4>Enquiry &amp; DFM Review</h4>
+              <p>Share your 2D drawing, CAD file, or sample. Our engineers review for mould feasibility, wall thickness, draft angles, and material suitability — and revert within 24 hours with a quote or DFM questions.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h4>Tooling Design &amp; Mould Build</h4>
+              <p>We design and manufacture the mould in-house, including runner system, cooling layout, and ejection mechanism. You receive mould design sign-off before any steel is cut.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h4>First Article &amp; Sample Approval</h4>
+              <p>First article samples are measured against drawing tolerances and submitted for your approval. We include a dimensional report with every first article submission. Changes at this stage are incorporated before production release.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h4>Production &amp; In-Process QC</h4>
+              <p>Production runs against locked process parameters. In-process QC checks are conducted at regular intervals. Critical dimensions are verified before any batch is approved for packing.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">05</div>
+            <div class="step-body">
+              <h4>Despatch &amp; Traceability</h4>
+              <p>Parts are packed, labelled with batch reference, and despatched with any requested documentation — delivery note, material certificate, or dimensional report. Full traceability from raw material to delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO WE WORK WITH -->
+<section class="section section-light">
+  <div class="container">
+    <span class="section-label">Who We Serve</span>
+    <h2 style="margin:12px 0 8px;">Who We Work With</h2>
+    <p style="margin-bottom:36px; max-width:640px;">APPL supplies automotive plastic components to a range of businesses across Pakistan's automotive industry and adjacent sectors.</p>
+    <div class="diff-grid">
+      <div class="diff-card">
+        <div class="diff-icon">🏭</div>
+        <h4>Tier-1 &amp; Tier-2 Vendors</h4>
+        <p>Manufacturers supplying directly to Toyota Indus, Honda Atlas, Pak Suzuki, and other OEMs — where consistency, documentation, and zero-defect supply are non-negotiable.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🔁</div>
+        <h4>Aftermarket Parts Manufacturers</h4>
+        <p>Companies producing replacement and accessory parts for Pakistan's large vehicle parc — where cost efficiency and fast turnaround are as important as part quality.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🔌</div>
+        <h4>EV &amp; New Entrant Assemblers</h4>
+        <p>New vehicle brands and EV assemblers entering Pakistan's market who need a local supplier capable of developing plastic components from scratch alongside their product development process.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">📦</div>
+        <h4>Auto Parts Importers &amp; Distributors</h4>
+        <p>Businesses importing vehicles or parts who need local manufacturing for cost reduction, localisation requirements, or faster supply chain response.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🛠️</div>
+        <h4>Automotive Equipment Manufacturers</h4>
+        <p>Companies building vehicle-adjacent equipment — workshop tools, diagnostic equipment, fleet management devices — who need precision plastic housings and components.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🚌</div>
+        <h4>Commercial Vehicle Sector</h4>
+        <p>Manufacturers of trucks, buses, and commercial vehicles, where plastic interior and under-bonnet components are required in smaller quantities but to high specification.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-white">
+  <div class="container" style="max-width:760px;">
+    <span class="section-label">Common Questions</span>
+    <h2 style="margin:12px 0 32px;">Frequently Asked Questions</h2>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <h4>Can you work from a CAD file or only from samples?</h4>
+        <p>Both. We prefer 2D or 3D CAD files (STEP, IGES, DXF, DWG) as they give us the dimensional data we need for mould design. However, if you have a physical sample or reference part, we can reverse-engineer it — our team will measure and model the part and submit a drawing for your approval before tooling begins.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>What tolerances can you hold consistently in production?</h4>
+        <p>For most automotive plastic parts, we achieve ±0.1 mm on critical fit features as a standard capability. Tighter tolerances (±0.05 mm) are achievable on small, geometrically simple features with optimised tooling — discuss your specific requirements at the enquiry stage and we will advise on what is realistically achievable in plastic injection moulding for your part geometry.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>Do you provide PPAP documentation?</h4>
+        <p>We provide dimensional inspection reports, material certificates, and batch traceability documentation as standard. If you require formal PPAP (Production Part Approval Process) documentation to specific OEM levels, please specify this at the enquiry stage so we can scope the documentation requirements into the project from the outset.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>What is the minimum order for automotive parts?</h4>
+        <p>Production runs typically start from 5,000 pieces per order, though this depends on part size, cycle time, and mould complexity. For first article / sample approval, we can produce as few as 100 pieces from the production mould. For very large or complex parts, minimum quantities can be discussed on a case-by-case basis.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>Can you colour-match to OEM interior colours?</h4>
+        <p>Yes. We mix masterbatch colour in-house and can match to RAL codes, Pantone references, OEM colour codes, or physical colour chips supplied by you. Colour is approved via sample submission before production begins. Batch-to-batch colour consistency is checked against the approved standard before despatch.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>How long does it take from enquiry to first samples?</h4>
+        <p>From confirmed order to first article samples typically takes 4–7 weeks for a single-cavity mould, depending on part complexity. Multi-cavity tooling (for higher-volume parts) takes 6–10 weeks. We provide a project schedule with every confirmed order so you can plan your supply chain accordingly.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section">
+  <div class="container" style="text-align:center; max-width:620px;">
+    <span class="section-label">Start a Project</span>
+    <h2 style="margin:12px 0 16px; color:var(--navy);">Ready to Discuss Your Automotive Part?</h2>
+    <p>Send us your drawing, CAD file, or sample. We'll review it, provide a DFM assessment, and revert with a quote within 24 hours. No obligation, no jargon.</p>
+    <div style="margin-top:32px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-primary">Submit a Drawing or Enquiry</a>
+      <a href="https://wa.me/923344381239?text=Hi%2C%20I%20am%20looking%20for%20automotive%20plastic%20parts%20and%20would%20like%20to%20discuss%20a%20project" class="btn btn-whatsapp" target="_blank">Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo" style="margin-bottom:16px; display:inline-flex;">
+        <span class="logo-mark">⬡</span>
+        <span class="logo-text" style="color:var(--white);">polymers<span class="logo-dot">.pk</span></span>
+      </a>
+      <p>Akhtar Polymers Private Limited — injection moulding and polymer trading from Lahore, Pakistan.</p>
+      <p style="margin-top:8px; font-size:.8rem;">Kot Lakhpat Industrial Estate, Lahore</p>
+    </div>
+    <div class="footer-links">
+      <h5>Manufacturing</h5>
+      <ul>
+        <li><a href="footwear.html">Footwear</a></li>
+        <li><a href="automotive.html">Automotive</a></li>
+        <li><a href="fmcg.html">FMCG</a></li>
+        <li><a href="custom-manufacturing.html">Custom</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Services &amp; Company</h5>
+      <ul>
+        <li><a href="engineering-services.html">Engineering Services</a></li>
+        <li><a href="polymer-trading.html">Polymer Trading</a></li>
+        <li><a href="about.html">About APPL</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h5>Get in Touch</h5>
+      <p><a href="tel:+923344381239">+92 334 4381239</a></p>
+      <p><a href="mailto:info@polymers.pk">info@polymers.pk</a></p>
+      <a href="https://wa.me/923344381239" class="btn btn-whatsapp btn-sm" target="_blank">Chat on WhatsApp</a>
+      <div class="footer-memberships"><span class="badge">PCJCCI Member</span><span class="badge">LCCI Member</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container"><p>&copy; 2026 Akhtar Polymers Private Limited · polymers.pk · All rights reserved · <a href="privacy-policy.html" style="color:rgba(255,255,255,.3);">Privacy Policy</a></p></div></div>
+</footer>
+
+<a href="https://wa.me/923344381239?text=Hi%2C%20I%20am%20looking%20for%20automotive%20plastic%20parts%20and%20found%20you%20on%20polymers.pk" class="wa-float" target="_blank" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<script src="script.js"></script>
+</body>
+</html>

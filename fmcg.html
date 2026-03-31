@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FMCG Plastic Packaging Manufacturing — Bottles, Caps &amp; Containers | Polymers.pk</title>
+  <meta name="description" content="Injection moulded plastic packaging for FMCG brands in Pakistan — bottles, caps, containers, dispensers, and custom packaging components. Food-grade materials, colour accuracy, high-volume consistency." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* FMCG-specific extras */
+    .product-showcase { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .product-card {
+      background:var(--white); border:1.5px solid var(--border);
+      border-radius:var(--radius); overflow:hidden;
+      transition:transform .2s, box-shadow .2s;
+    }
+    .product-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-lg); }
+    .product-card-img {
+      height:180px; background:linear-gradient(135deg,var(--bg2) 0%,var(--border) 100%);
+      display:flex; align-items:center; justify-content:center;
+      font-size:3rem; border-bottom:1px solid var(--border);
+    }
+    .product-card-body { padding:20px; }
+    .product-card-body h4 { color:var(--navy); margin-bottom:8px; }
+    .product-card-body p  { font-size:.875rem; }
+
+    .material-detail-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .material-detail-card {
+      background:var(--bg); border:1.5px solid var(--border); border-radius:10px; padding:20px;
+    }
+    .material-detail-card .mat-tag {
+      display:inline-block; background:var(--navy); color:var(--white);
+      font-size:.7rem; font-weight:700; letter-spacing:.06em; padding:3px 9px; border-radius:4px; margin-bottom:10px;
+    }
+    .material-detail-card .mat-tag.green { background:#1a6b3a; }
+    .material-detail-card h4 { color:var(--navy); margin-bottom:8px; font-size:.95rem; }
+
+    .client-feature {
+      background:linear-gradient(135deg,var(--navy) 0%,#243B55 100%);
+      border-radius:var(--radius); padding:48px; color:var(--white);
+      display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;
+    }
+    .client-feature h2 { color:var(--white); margin-bottom:16px; }
+    .client-feature p  { color:rgba(255,255,255,.75); }
+    .client-chips      { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .client-chip {
+      background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2);
+      color:var(--white); font-size:.82rem; font-weight:600; padding:6px 14px; border-radius:100px;
+    }
+    .client-stat-col    { display:flex; flex-direction:column; gap:20px; }
+    .client-stat {
+      background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12);
+      border-radius:10px; padding:24px;
+    }
+    .client-stat .num  { font-size:2rem; font-weight:800; color:var(--amber); }
+    .client-stat .lbl  { font-size:.8rem; color:rgba(255,255,255,.6); margin-top:4px; }
+
+    .spec-table { width:100%; border-collapse:collapse; }
+    .spec-table td { padding:12px 16px; border-bottom:1px solid var(--border); font-size:.9rem; }
+    .spec-table tr:last-child td { border-bottom:none; }
+    .spec-table td:first-child { font-weight:600; color:var(--navy); width:40%; }
+    .spec-table tr:nth-child(even) td { background:var(--bg); }
+
+    .food-grade-badge {
+      display:inline-flex; align-items:center; gap:6px;
+      background:rgba(26,107,58,.1); border:1px solid rgba(26,107,58,.25);
+      color:#1a6b3a; font-size:.78rem; font-weight:700;
+      padding:4px 12px; border-radius:100px; margin-left:8px;
+    }
+
+    @media(max-width:768px){
+      .product-showcase { grid-template-columns:1fr 1fr; }
+      .client-feature { grid-template-columns:1fr; padding:32px; }
+      .material-detail-grid { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-mark">⬡</span>
+      <span class="logo-text">polymers<span class="logo-dot">.pk</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="nav-item-dropdown">
+        <button class="nav-parent active" aria-haspopup="true">
+          Manufacturing Expertise
+          <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <ul class="nav-dropdown">
+          <li><a href="footwear.html">
+            <span class="nav-dropdown-icon">👟</span>
+            <span class="nav-dropdown-label"><strong>Footwear</strong><span>Soles, heels &amp; components</span></span>
+          </a></li>
+          <li><a href="automotive.html">
+            <span class="nav-dropdown-icon">🚗</span>
+            <span class="nav-dropdown-label"><strong>Automotive</strong><span>Clips, trims &amp; brackets</span></span>
+          </a></li>
+          <li><a href="fmcg.html" class="active">
+            <span class="nav-dropdown-icon">🧴</span>
+            <span class="nav-dropdown-label"><strong>FMCG</strong><span>Bottles, caps &amp; packaging</span></span>
+          </a></li>
+          <li><a href="custom-manufacturing.html">
+            <span class="nav-dropdown-icon">⚙️</span>
+            <span class="nav-dropdown-label"><strong>Custom Manufacturing</strong><span>Any bespoke requirement</span></span>
+          </a></li>
+        </ul>
+      </li>
+      <li><a href="engineering-services.html">Engineering Services</a></li>
+      <li><a href="polymer-trading.html">Polymer Trading</a></li>
+      <li class="nav-item-dropdown align-right">
+        <button class="nav-parent" aria-haspopup="true">
+          More
+          <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <ul class="nav-dropdown">
+          <li><a href="about.html">
+            <span class="nav-dropdown-icon">🏭</span>
+            <span class="nav-dropdown-label"><strong>About APPL</strong><span>Our story &amp; values</span></span>
+          </a></li>
+          <li><a href="privacy-policy.html">
+            <span class="nav-dropdown-icon">🔒</span>
+            <span class="nav-dropdown-label"><strong>Privacy Policy</strong><span>How we handle your data</span></span>
+          </a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>›</span>
+      <a href="#">Manufacturing Expertise</a> <span>›</span>
+      <span>FMCG</span>
+    </div>
+    <span class="section-label">Manufacturing Expertise</span>
+    <h1>FMCG Plastic Packaging<br>Manufacturing</h1>
+    <p>Injection moulded packaging components for Pakistan's FMCG sector — caps, closures, dispensers, containers, and custom parts produced in food-grade materials with the colour accuracy and volume consistency that consumer brands demand.</p>
+    <div style="margin-top:32px; display:flex; gap:14px; flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-primary">Request a Sample</a>
+      <a href="https://wa.me/923344381239?text=Hi%2C%20I%20am%20looking%20for%20FMCG%20plastic%20packaging%20and%20found%20you%20on%20polymers.pk" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
+    </div>
+    <div class="hero-trust" style="margin-top:32px;">
+      <span class="trust-item">✓ Food-grade PP &amp; HDPE available</span>
+      <span class="trust-item">✓ Colour-accurate — matched in-house</span>
+      <span class="trust-item">✓ High-volume consistency</span>
+      <span class="trust-item">✓ Custom moulds &amp; private label</span>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section section-white">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <span class="section-label">Our FMCG Expertise</span>
+        <h2 style="margin:12px 0 20px;">Packaging That Performs on Shelf and in Use</h2>
+        <p>In the FMCG sector, packaging is not a secondary consideration — it is part of the product. A cap that does not seal reliably. A dispenser pump that sticks. A container in the wrong shade of the brand's blue. Any of these failures reaches the consumer and reflects on the brand, not the manufacturer they will never see.</p>
+        <p style="margin-top:14px;">APPL's injection moulding capability is well suited to the precise requirements of FMCG packaging. We work with food-grade polypropylene and HDPE, hold colour consistency batch-to-batch using our in-house masterbatch compounding, and produce at the volumes that FMCG supply chains require. Our moulds are designed for cycle efficiency — because in high-volume packaging, seconds per cycle translate directly into cost.</p>
+        <p style="margin-top:14px;">Whether you are launching a new product and need a custom pack shape developed from scratch, or you need a reliable local manufacturer for an existing cap or container component, APPL can deliver both.</p>
+        <a href="contact.html" class="link-arrow" style="margin-top:16px; display:inline-flex;">Discuss your packaging requirement →</a>
+      </div>
+      <div>
+        <div class="story-img-placeholder" style="aspect-ratio:4/3;">
+          <div class="img-icon">🧴</div>
+          <p>FMCG packaging / factory photo<br><em style="font-size:.75rem;">Replace with real product photo</em></p>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px;">
+          <div class="stat-card">
+            <div class="stat-num">FG</div>
+            <div class="stat-label">Food-grade material grades</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">In-house colour compounding</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">Multi</div>
+            <div class="stat-label">-cavity tooling for volume</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">Any</div>
+            <div class="stat-label">Pack shape or closure type</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT RANGE -->
+<section class="section section-light">
+  <div class="container">
+    <span class="section-label">What We Make</span>
+    <h2 style="margin:12px 0 8px;">FMCG Packaging Products</h2>
+    <p style="margin-bottom:36px; max-width:640px;">From simple screw caps to complex dispensing systems, APPL produces a broad range of plastic packaging components for food, personal care, household, and pharma-adjacent consumer products.</p>
+    <div class="product-showcase">
+
+      <div class="product-card">
+        <div class="product-card-img">🔩</div>
+        <div class="product-card-body">
+          <h4>Caps &amp; Closures</h4>
+          <p>Screw caps, flip-top closures, snap-on lids, press-and-turn child-resistant closures, and tamper-evident caps. Designed with the thread form, sealing rib, and torque profile your container requires. Available in any colour, any size.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">PP</span>
+            <span class="tag">HDPE</span>
+            <span class="tag">LDPE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">🫙</div>
+        <div class="product-card-body">
+          <h4>Jars &amp; Containers</h4>
+          <p>Wide-mouth jars, round and square containers, pots, and tubs for food, personal care, and household products. Stackable profiles available. Paired with matching lids produced on the same tooling programme for guaranteed fit.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">PP</span>
+            <span class="tag">COPP</span>
+            <span class="tag">PET-compatible moulds</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">💧</div>
+        <div class="product-card-body">
+          <h4>Dispensers &amp; Pumps</h4>
+          <p>Lotion pump bodies, trigger spray components, disc-top closures, and push-pull dispensers. The mechanical components require precise tolerances to ensure smooth actuation — this is where our tooling precision and material selection knowledge matter most.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">PP</span>
+            <span class="tag">PE</span>
+            <span class="tag">POM (moving parts)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">🧃</div>
+        <div class="product-card-body">
+          <h4>Bottles &amp; Preforms</h4>
+          <p>Injection moulded bottle components, wide-neck bottles, and preforms for blow moulding. We produce bottle bodies and matched caps as a system — a single supplier for the complete packaging unit, simplifying your supply chain.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">PP</span>
+            <span class="tag">HDPE</span>
+            <span class="tag">COPP (clarity)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">📦</div>
+        <div class="product-card-body">
+          <h4>Trays &amp; Inners</h4>
+          <p>Product presentation trays, blister pack backing trays, gift box inners, and retail display inserts. Structural but lightweight — designed to protect the product and present it at point of sale in a way that supports the brand.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">PP</span>
+            <span class="tag">HIPS</span>
+            <span class="tag">ABS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-img">🎨</div>
+        <div class="product-card-body">
+          <h4>Custom &amp; Private Label Packaging</h4>
+          <p>A unique pack shape designed for your brand — developed from a sketch or brief, modelled, tooled, sampled, and put into production entirely in-house. Many FMCG brands use pack shape as a brand asset; APPL can help you build yours from scratch.</p>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="tag">Any material</span>
+            <span class="tag">Full design support</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECTOR CONTEXT -->
+<section class="section section-white">
+  <div class="container">
+    <div class="client-feature">
+      <div>
+        <span class="section-label" style="color:rgba(255,255,255,.6);">Pakistan FMCG Sector</span>
+        <h2>Built for Pakistan's Consumer Brands</h2>
+        <p>Pakistan's FMCG sector — personal care, food, beverages, household products, and pharma — is large, growing, and increasingly brand-conscious. Consumers recognise pack quality. Retailers reward it with better shelf positioning. Brands that invest in packaging design and consistency win on shelf and build loyalty.</p>
+        <p style="margin-top:14px;">APPL serves FMCG packaging buyers who need a local manufacturer with the technical capability to produce to brand specification — not just a generic cap or container that approximates what they need. Our in-house colour compounding, mould ownership, and QC process mean that what you approve at the sample stage is what ships in every subsequent batch.</p>
+        <div class="client-chips">
+          <span class="client-chip">Personal care brands</span>
+          <span class="client-chip">Food manufacturers</span>
+          <span class="client-chip">Household products</span>
+          <span class="client-chip">Pharma packaging</span>
+          <span class="client-chip">Cosmetics brands</span>
+          <span class="client-chip">Contract packers</span>
+        </div>
+      </div>
+      <div class="client-stat-col">
+        <div class="client-stat">
+          <div class="num">Food-Grade</div>
+          <div class="lbl">PP and HDPE available for direct food-contact applications</div>
+        </div>
+        <div class="client-stat">
+          <div class="num">Any Colour</div>
+          <div class="lbl">Masterbatch compounded in-house — Pantone, RAL, or brand chip matching</div>
+        </div>
+        <div class="client-stat">
+          <div class="num">Own Mould</div>
+          <div class="lbl">You own the mould — protecting your pack design and your supply continuity</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section class="section section-light">
+  <div class="container">
+    <span class="section-label">Material Expertise</span>
+    <h2 style="margin:12px 0 8px;">Packaging Polymers — Chosen for the Application</h2>
+    <p style="margin-bottom:36px; max-width:640px;">The right material for FMCG packaging balances food safety, appearance, mechanical performance, and cost. We process all the major packaging polymers and will recommend the right grade for your specific application.</p>
+    <div class="material-detail-grid">
+
+      <div class="material-detail-card">
+        <span class="mat-tag green">Food-Grade</span>
+        <h4>Polypropylene (PP) <span class="food-grade-badge">✓ Food Safe</span></h4>
+        <p>The most versatile FMCG packaging material. Excellent chemical resistance, steam-sterilisable (autoclave-safe for food processing), and available in clarity grades (COPP) for see-through containers. Used for caps, closures, containers, jars, and most household packaging. Lightweight, rigid, and cost-effective at high volumes. Our most processed material for FMCG applications.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag green">Food-Grade</span>
+        <h4>HDPE — High Density Polyethylene <span class="food-grade-badge">✓ Food Safe</span></h4>
+        <p>The industry standard for bottles, jerry cans, and wide-neck containers carrying liquids — from edible oils to shampoo to cleaning products. HDPE is chemically inert, UV-stable in pigmented grades, and approved for direct food contact. It offers excellent drop resistance for containers that are handled frequently or shipped in bulk quantities.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag">COPP</span>
+        <h4>Clarified Polypropylene (COPP)</h4>
+        <p>Where PP needs to be transparent. Clarifying agents are compounded into standard PP to achieve near-glass clarity — used for food containers where the consumer needs to see the product, cosmetic jars where the content is part of the product experience, and premium packaging where clarity signals quality. Maintains all the processing advantages of PP.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag green">Food-Grade</span>
+        <h4>LDPE — Low Density Polyethylene <span class="food-grade-badge">✓ Food Safe</span></h4>
+        <p>Soft, flexible, and squeezable — LDPE is used for flexible caps, squeeze bottle components, and any closure that requires flex to operate (flip-top living hinges, for example). Its low stiffness and excellent chemical resistance make it ideal for packaging containing solvents, cosmetics, or food products where flexible dispensing is part of the user experience.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag">PVC</span>
+        <h4>PVC — Polyvinyl Chloride</h4>
+        <p>Used for rigid transparent packaging where optical clarity and a premium feel are required at a lower cost than COPP. PVC is commonly used for cosmetic packaging, blisters, and display containers. Note: not suitable for direct food contact in most applications — we will advise on appropriate food-contact alternatives where needed.</p>
+      </div>
+
+      <div class="material-detail-card">
+        <span class="mat-tag">ABS / HIPS</span>
+        <h4>ABS &amp; HIPS — Rigid Display Packaging</h4>
+        <p>For packaging that is more than a container — display stands, premium gift box inserts, cosmetic compacts, and retail fixtures that form part of the branded product experience. ABS provides a superior surface finish for painted or chrome-effect components. HIPS is a more cost-effective option for back-of-house trays and inner packaging structures.</p>
+      </div>
+
+    </div>
+    <p style="margin-top:24px; font-size:.875rem; color:var(--text-muted);">All food-grade material certificates are available on request. We maintain traceability from raw material batch to finished part despatch.</p>
+  </div>
+</section>
+
+<!-- SPECIALISATIONS -->
+<section class="section" style="background:var(--navy);">
+  <div class="container">
+    <span class="section-label" style="color:rgba(255,255,255,.5);">What Makes Us Different</span>
+    <h2 style="color:var(--white); margin:12px 0 36px; max-width:560px;">FMCG Packaging Specialisations</h2>
+    <div class="diff-grid">
+
+      <div class="diff-card">
+        <div class="diff-icon">🎨</div>
+        <h4>Colour Accuracy, Batch to Batch</h4>
+        <p>Brand colour is non-negotiable in FMCG. Our in-house masterbatch compounding means we can match Pantone, RAL, or a physical colour chip — and replicate it precisely across every subsequent production batch. No colour drift between orders.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">🔒</div>
+        <h4>Food-Grade Material Compliance</h4>
+        <p>We process food-grade PP and HDPE grades with material certificates available for every batch. If your packaging has direct food contact requirements, we will specify the correct grade and provide the documentation your procurement team needs.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">⚡</div>
+        <h4>High-Volume Cycle Efficiency</h4>
+        <p>Packaging economics are won in cycle time. Our multi-cavity moulds are designed for fast cycles — more parts per hour, lower cost per unit. This matters at the run sizes that FMCG brands require.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">🏗️</div>
+        <h4>Mould Design for Packaging</h4>
+        <p>Packaging moulds have specific requirements — side actions for undercuts in closures, stripper plates for thin-walled containers, hot runners for consistent fill. Our mould shop designs and builds tooling specifically for packaging applications.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">🔬</div>
+        <h4>QC: Seal, Fit &amp; Appearance</h4>
+        <p>Our QC process for packaging components checks thread engagement, seal torque (for closures), dimensional fit, and visual appearance against colour and surface standards. We check the functional performance of what we ship — not just the dimensions.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-icon">📋</div>
+        <h4>New Product Development Support</h4>
+        <p>Got a brief for a new pack shape? Our team works from sketches, mood boards, or reference products to develop a mould design, produce samples, and iterate until the packaging matches your vision. From brief to production in weeks, not months.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SPECIFICATIONS TABLE -->
+<section class="section section-white">
+  <div class="container">
+    <div class="two-col" style="align-items:start;">
+      <div>
+        <span class="section-label">Technical Specifications</span>
+        <h2 style="margin:12px 0 24px;">Production Capabilities</h2>
+        <table class="spec-table">
+          <tbody>
+            <tr>
+              <td>Part Weight Range</td>
+              <td>0.5 g – 500 g</td>
+            </tr>
+            <tr>
+              <td>Machine Tonnage</td>
+              <td>50T – 400T clamping force</td>
+            </tr>
+            <tr>
+              <td>Cavitation</td>
+              <td>Single to 16-cavity (application dependent)</td>
+            </tr>
+            <tr>
+              <td>Minimum Order Quantity</td>
+              <td>5,000 pcs (standard)<br>500 pcs (sample / NPD)</td>
+            </tr>
+            <tr>
+              <td>Mould Lead Time</td>
+              <td>3–5 weeks (single cavity)<br>5–8 weeks (multi-cavity)</td>
+            </tr>
+            <tr>
+              <td>Production Lead Time</td>
+              <td>1–2 weeks (existing mould)</td>
+            </tr>
+            <tr>
+              <td>Wall Thickness Range</td>
+              <td>0.8 mm – 6 mm</td>
+            </tr>
+            <tr>
+              <td>Surface Finish</td>
+              <td>Gloss, matte, stipple texture, custom grain</td>
+            </tr>
+            <tr>
+              <td>Colour Matching</td>
+              <td>Pantone, RAL, physical chip — in-house compounding</td>
+            </tr>
+            <tr>
+              <td>Material Certification</td>
+              <td>Available for food-grade grades on request</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <span class="section-label">Development Process</span>
+        <h2 style="margin:12px 0 24px;">From Brief to Shelf</h2>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h4>Packaging Brief</h4>
+              <p>Tell us what you need: the product it contains, the capacity, how it opens, the consumer experience you want, your brand colour, and any reference packaging. The more context you give us, the better the outcome.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h4>Design &amp; DFM Review</h4>
+              <p>We model the pack or closure in 3D and review for mould feasibility — wall thickness, draft angles, undercuts, sealing geometry. We share the design with you and incorporate your feedback before any tooling begins.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h4>Colour Match &amp; Approval</h4>
+              <p>We compound the masterbatch to your colour specification and produce colour chips for approval before the mould is built. This separates the colour approval from the tooling timeline, saving weeks.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h4>Mould Build &amp; First Samples</h4>
+              <p>The mould is built in-house and first samples are produced. You receive physical samples for testing — fit with your container, seal performance, consumer feel — before production is approved.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">05</div>
+            <div class="step-body">
+              <h4>Production &amp; Repeat Supply</h4>
+              <p>Once samples are approved, production begins. Your mould is stored and maintained by APPL. Repeat orders are processed against locked process parameters — consistent quality, every run.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO WE WORK WITH -->
+<section class="section section-light">
+  <div class="container">
+    <span class="section-label">Who We Serve</span>
+    <h2 style="margin:12px 0 8px;">Who We Work With</h2>
+    <p style="margin-bottom:36px; max-width:640px;">APPL supplies FMCG packaging components to brand owners and manufacturers across Pakistan's consumer sector.</p>
+    <div class="diff-grid">
+      <div class="diff-card">
+        <div class="diff-icon">💄</div>
+        <h4>Personal Care &amp; Cosmetics Brands</h4>
+        <p>Skincare, haircare, and cosmetics companies that need caps, pump dispensers, jars, and tubes produced in brand colours with a finish that reflects the quality of the product inside.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🍽️</div>
+        <h4>Food &amp; Beverage Manufacturers</h4>
+        <p>Food producers needing food-safe caps, closures, and containers — from condiment lids to sauce bottles to food storage containers. Material certificates provided as standard for food-contact applications.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🧹</div>
+        <h4>Household Products Companies</h4>
+        <p>Manufacturers of cleaning products, laundry care, and home essentials who need trigger spray components, caps, bottles, and dispensers in high volumes at competitive unit cost.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">💊</div>
+        <h4>Pharma-Adjacent Packaging</h4>
+        <p>Supplement brands, OTC healthcare manufacturers, and wellness companies who need child-resistant closures, tamper-evident caps, and pharmaceutical-style containers for their consumer products.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">📦</div>
+        <h4>Contract Packers &amp; Co-Manufacturers</h4>
+        <p>Third-party packing operations who need reliable cap and closure supply for the brands they pack on behalf of — where consistency and on-time delivery are as important as unit cost.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🚀</div>
+        <h4>New Brand Launches</h4>
+        <p>Entrepreneurs and brand owners launching new consumer products who need a manufacturer that can develop a custom pack shape alongside their product — from brief to production-ready samples in weeks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-white">
+  <div class="container" style="max-width:760px;">
+    <span class="section-label">Common Questions</span>
+    <h2 style="margin:12px 0 32px;">Frequently Asked Questions</h2>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <h4>Can you guarantee colour consistency across repeat orders?</h4>
+        <p>Yes — this is one of our core strengths for FMCG customers. Because we compound masterbatch colour in-house, we control the colour specification rather than relying on an external supplier's batch. Each production run is colour-checked against the approved standard before despatch. Colour chips from your approved batch are retained as the reference for all future orders.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>Are your materials safe for direct food contact?</h4>
+        <p>We process food-grade PP and HDPE grades that are approved for direct food contact under relevant regulations. Material certificates are available on request. If you have specific regulatory requirements (e.g., EU food contact regulations for export markets), please specify these at the enquiry stage and we will advise on the appropriate grade and documentation.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>Can you develop a completely new pack shape from a sketch?</h4>
+        <p>Absolutely. Bring us a sketch, a reference product, a mood board, or just a written brief — we will model the pack in 3D, share the design for your feedback, and incorporate your changes before tooling. Many of our FMCG clients use a custom pack shape as a brand asset; we can help you build that asset from a blank page.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>What is the minimum order quantity for packaging components?</h4>
+        <p>For standard production runs, our typical minimum is 5,000 pieces — though this varies by part size and mould cavitation. For new product development and sample approval, we can produce as few as 500 pieces from the production mould. Once production is established, repeat orders can be structured around your stocking requirements.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>Who owns the mould?</h4>
+        <p>You do. Once the mould is paid for and production samples are approved, the mould belongs to you. APPL stores and maintains it as part of our service — but it is your asset. If you ever need to move production, you can take your mould with you. This is our standard arrangement for all clients.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>Can you match an existing cap or container that I am currently importing?</h4>
+        <p>Yes. Send us the existing component and we will measure it, review the geometry, advise on material matching, and quote for local production. Replacing an import with local manufacture typically saves 30–50% on unit cost and removes the lead time and logistics risk of international supply. We can usually have first local samples within 4–6 weeks of confirmed order.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section">
+  <div class="container" style="text-align:center; max-width:620px;">
+    <span class="section-label">Start a Project</span>
+    <h2 style="margin:12px 0 16px; color:var(--navy);">Ready to Discuss Your Packaging?</h2>
+    <p>Whether you have a drawing, an existing component to replicate, or just a brief for a new pack shape — start a conversation. We will respond within 24 hours with a clear next step.</p>
+    <div style="margin-top:32px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-primary">Send Your Brief or Enquiry</a>
+      <a href="https://wa.me/923344381239?text=Hi%2C%20I%20am%20looking%20for%20FMCG%20plastic%20packaging%20and%20would%20like%20to%20discuss%20a%20project" class="btn btn-whatsapp" target="_blank">Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo" style="margin-bottom:16px; display:inline-flex;">
+        <span class="logo-mark">⬡</span>
+        <span class="logo-text" style="color:var(--white);">polymers<span class="logo-dot">.pk</span></span>
+      </a>
+      <p>Akhtar Polymers Private Limited — injection moulding and polymer trading from Lahore, Pakistan.</p>
+      <p style="margin-top:8px; font-size:.8rem;">Kot Lakhpat Industrial Estate, Lahore</p>
+    </div>
+    <div class="footer-links">
+      <h5>Manufacturing</h5>
+      <ul>
+        <li><a href="footwear.html">Footwear</a></li>
+        <li><a href="automotive.html">Automotive</a></li>
+        <li><a href="fmcg.html">FMCG</a></li>
+        <li><a href="custom-manufacturing.html">Custom</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Services &amp; Company</h5>
+      <ul>
+        <li><a href="engineering-services.html">Engineering Services</a></li>
+        <li><a href="polymer-trading.html">Polymer Trading</a></li>
+        <li><a href="about.html">About APPL</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h5>Get in Touch</h5>
+      <p><a href="tel:+923344381239">+92 334 4381239</a></p>
+      <p><a href="mailto:info@polymers.pk">info@polymers.pk</a></p>
+      <a href="https://wa.me/923344381239" class="btn btn-whatsapp btn-sm" target="_blank">Chat on WhatsApp</a>
+      <div class="footer-memberships"><span class="badge">PCJCCI Member</span><span class="badge">LCCI Member</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container"><p>&copy; 2026 Akhtar Polymers Private Limited · polymers.pk · All rights reserved · <a href="privacy-policy.html" style="color:rgba(255,255,255,.3);">Privacy Policy</a></p></div></div>
+</footer>
+
+<a href="https://wa.me/923344381239?text=Hi%2C%20I%20am%20looking%20for%20FMCG%20packaging%20and%20found%20you%20on%20polymers.pk" class="wa-float" target="_blank" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<script src="script.js"></script>
+</body>
+</html>

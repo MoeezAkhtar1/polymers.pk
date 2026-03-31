@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Footwear Component Manufacturing — Soles, Heels &amp; More | Polymers.pk</title>
+  <meta name="description" content="Pakistan's most agile footwear component manufacturer. Custom shoe soles, heels and components via injection moulding. Trusted by Stylo and Insignia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Footwear-specific extras */
+    .product-showcase { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .product-card {
+      background:var(--white); border:1.5px solid var(--border);
+      border-radius:var(--radius); overflow:hidden;
+      transition:transform .2s, box-shadow .2s;
+    }
+    .product-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-lg); }
+    .product-card-img {
+      height:180px; background:linear-gradient(135deg,var(--bg2) 0%,var(--border) 100%);
+      display:flex; align-items:center; justify-content:center;
+      font-size:3rem; border-bottom:1px solid var(--border);
+    }
+    .product-card-body { padding:20px; }
+    .product-card-body h4 { color:var(--navy); margin-bottom:8px; }
+    .product-card-body p  { font-size:.875rem; }
+
+    .material-detail-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .material-detail-card {
+      background:var(--bg); border:1.5px solid var(--border); border-radius:10px; padding:20px;
+    }
+    .material-detail-card .mat-tag {
+      display:inline-block; background:var(--navy); color:var(--white);
+      font-size:.7rem; font-weight:700; letter-spacing:.06em; padding:3px 9px; border-radius:4px; margin-bottom:10px;
+    }
+    .material-detail-card h4 { color:var(--navy); margin-bottom:8px; font-size:.95rem; }
+
+    .client-feature {
+      background:linear-gradient(135deg,var(--navy) 0%,#243B55 100%);
+      border-radius:var(--radius); padding:48px; color:var(--white);
+      display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;
+    }
+    .client-feature h2 { color:var(--white); margin-bottom:16px; }
+    .client-feature p  { color:rgba(255,255,255,.75); }
+    .client-chips      { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .client-chip {
+      background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2);
+      color:var(--white); font-size:.82rem; font-weight:600; padding:6px 14px; border-radius:100px;
+    }
+    .client-stat-col    { display:flex; flex-direction:column; gap:20px; }
+    .client-stat {
+      background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12);
+      border-radius:10px; padding:24px;
+    }
+    .client-stat .num  { font-size:2rem; font-weight:800; color:var(--amber); }
+    .client-stat .lbl  { font-size:.8rem; color:rgba(255,255,255,.6); margin-top:4px; }
+
+    .spec-table { width:100%; border-collapse:collapse; }
+    .spec-table td { padding:12px 16px; border-bottom:1px solid var(--border); font-size:.9rem; }
+    .spec-table tr:last-child td { border-bottom:none; }
+    .spec-table td:first-child { font-weight:600; color:var(--navy); width:40%; }
+    .spec-table tr:nth-child(even) td { background:var(--bg); }
+
+    @media(max-width:768px){
+      .product-showcase { grid-template-columns:1fr 1fr; }
+      .client-feature { grid-template-columns:1fr; padding:32px; }
+      .material-detail-grid { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-mark">⬡</span>
+      <span class="logo-text">polymers<span class="logo-dot">.pk</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="nav-item-dropdown">
+        <button class="nav-parent active" aria-haspopup="true">
+          Manufacturing Expertise
+          <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <ul class="nav-dropdown">
+          <li><a href="footwear.html" class="active">
+            <span class="nav-dropdown-icon">👟</span>
+            <span class="nav-dropdown-label"><strong>Footwear</strong><span>Soles, heels &amp; components</span></span>
+          </a></li>
+          <li><a href="automotive.html">
+            <span class="nav-dropdown-icon">🚗</span>
+            <span class="nav-dropdown-label"><strong>Automotive</strong><span>Clips, trims &amp; brackets</span></span>
+          </a></li>
+          <li><a href="fmcg.html">
+            <span class="nav-dropdown-icon">🧴</span>
+            <span class="nav-dropdown-label"><strong>FMCG</strong><span>Bottles, caps &amp; packaging</span></span>
+          </a></li>
+          <li><a href="custom-manufacturing.html">
+            <span class="nav-dropdown-icon">⚙️</span>
+            <span class="nav-dropdown-label"><strong>Custom Manufacturing</strong><span>Any bespoke requirement</span></span>
+          </a></li>
+        </ul>
+      </li>
+      <li><a href="engineering-services.html">Engineering Services</a></li>
+      <li><a href="polymer-trading.html">Polymer Trading</a></li>
+      <li class="nav-item-dropdown align-right">
+        <button class="nav-parent" aria-haspopup="true">
+          More
+          <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <ul class="nav-dropdown">
+          <li><a href="about.html">
+            <span class="nav-dropdown-icon">🏭</span>
+            <span class="nav-dropdown-label"><strong>About APPL</strong><span>Our story &amp; values</span></span>
+          </a></li>
+          <li><a href="privacy-policy.html">
+            <span class="nav-dropdown-icon">🔒</span>
+            <span class="nav-dropdown-label"><strong>Privacy Policy</strong><span>How we handle your data</span></span>
+          </a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>›</span>
+      <a href="#">Manufacturing Expertise</a> <span>›</span>
+      <span>Footwear</span>
+    </div>
+    <span class="section-label">Manufacturing Expertise</span>
+    <h1>Footwear Component<br>Manufacturing</h1>
+    <p>Pakistan's most agile footwear component manufacturer — custom injection moulded soles, heels, and components, designed and built entirely in-house. Trusted by Stylo and Insignia.</p>
+    <div style="margin-top:32px; display:flex; gap:14px; flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-primary">Request a Sample</a>
+      <a href="https://wa.me/923344381239?text=Hi%2C%20I%20am%20looking%20for%20footwear%20components%20and%20found%20you%20on%20polymers.pk" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
+    </div>
+    <div class="hero-trust" style="margin-top:32px;">
+      <span class="trust-item">✓ Trusted by Stylo &amp; Insignia</span>
+      <span class="trust-item">✓ Custom moulds in-house</span>
+      <span class="trust-item">✓ Female footwear specialists</span>
+      <span class="trust-item">✓ 5,000+ unit runs</span>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO: WHY FOOTWEAR -->
+<section class="section section-white">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <span class="section-label">Our Footwear Expertise</span>
+        <h2 style="margin:12px 0 20px;">Deep Expertise in Female Footwear Components</h2>
+        <p>Footwear is where APPL began — and where we have built our deepest engineering knowledge. Our founding partnership with Stylo Group — one of Pakistan's most recognised footwear companies — gave us years of demanding, specification-driven production experience that most injection moulders in Pakistan simply do not have.</p>
+        <p style="margin-top:14px;">The result is a team that understands the structural requirements of shoe soles, the weight and flex tolerances that matter in heels, and the finishing standards that premium footwear brands demand. We bring this knowledge to every footwear client — whether you are a major national brand or a growing label just starting out.</p>
+        <p style="margin-top:14px;">Because we make our own moulds in-house, we can work with you from the very first sketch — iterating on shape, flex, thickness, and colour before a single production run begins.</p>
+        <a href="contact.html" class="link-arrow" style="margin-top:16px; display:inline-flex;">Request a design consultation →</a>
+      </div>
+      <div>
+        <div class="story-img-placeholder" style="aspect-ratio:4/3;">
+          <div class="img-icon">👠</div>
+          <p>Shoe soles / factory photo<br><em style="font-size:.75rem;">Replace with real product photo</em></p>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px;">
+          <div class="stat-card">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">In-House — moulds, R&D, QC</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">5K+</div>
+            <div class="stat-label">Minimum run size</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">24h</div>
+            <div class="stat-label">Quote response time</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">Any</div>
+            <div class="stat-label">Colour — mixed in-house</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT RANGE -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label">What We Make</span>
+      <h2>Footwear Products We Manufacture</h2>
+      <p class="section-sub">Every product is custom-engineered to your specification — shape, material, colour, finish, and hardness.</p>
+    </div>
+    <div class="product-showcase">
+      <div class="product-card">
+        <div class="product-card-img">👟</div>
+        <div class="product-card-body">
+          <h4>Flat &amp; Platform Soles</h4>
+          <p>Single and multi-layer flat soles for casual and fashion footwear. Available in TPU, TPE, PVC, and EVA-style compounds. Custom tread patterns, thickness, and flex ratings.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">👠</div>
+        <div class="product-card-body">
+          <h4>Heeled Soles &amp; Stiletto Units</h4>
+          <p>Precision-moulded heeled units including block heels, kitten heels, and stiletto heel blanks. Our female footwear expertise means we understand the structural requirements that matter.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">🔩</div>
+        <div class="product-card-body">
+          <h4>Heel Caps &amp; Heel Inserts</h4>
+          <p>Replacement heel caps, heel tips, and load-bearing inserts. Manufactured to precise dimensional tolerances for consistent fit across production runs.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">🧩</div>
+        <div class="product-card-body">
+          <h4>Outsole Units</h4>
+          <p>Complete outsole units for formal, casual, and fashion footwear. Full flexibility on tread design, material hardness (shore), colour, and anti-slip requirements.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">⬡</div>
+        <div class="product-card-body">
+          <h4>Decorative &amp; Structural Components</h4>
+          <p>Buckles, clips, toe caps, counters, and other injection-moulded decorative or structural footwear components. Any shape that can be tooled, we can make.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">✨</div>
+        <div class="product-card-body">
+          <h4>Custom &amp; Private Label</h4>
+          <p>No existing design? No problem. Bring us a sketch, a reference sample, or just a brief — we will develop the mould and produce samples for your approval before committing to a run.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENT FEATURE: STYLO -->
+<section class="section section-white">
+  <div class="container">
+    <div class="client-feature">
+      <div>
+        <span class="section-label section-label--light">Our Track Record</span>
+        <h2>Trusted Manufacturing Partner to Pakistan's Leading Footwear Group</h2>
+        <p>Our relationship with Stylo Group — which includes Stylo, Insignia, MJMS, and HMPL Pvt Ltd — is the foundation of our footwear expertise. We have produced soles, heels, and components for multiple product lines across their portfolio.</p>
+        <p style="margin-top:14px; color:rgba(255,255,255,.75);">What this means for you as a new client: you are working with a manufacturer that has already proven its ability to deliver consistent quality to demanding specifications, at production volumes that matter.</p>
+        <div class="client-chips">
+          <span class="client-chip">Stylo</span>
+          <span class="client-chip">Insignia</span>
+          <span class="client-chip">MJMS Pvt Ltd</span>
+          <span class="client-chip">HMPL Pvt Ltd</span>
+        </div>
+      </div>
+      <div class="client-stat-col">
+        <div class="client-stat">
+          <div class="num">Stylo Group</div>
+          <div class="lbl">Pakistan's leading women's footwear retail brand — hundreds of stores nationwide</div>
+        </div>
+        <div class="client-stat">
+          <div class="num">Insignia</div>
+          <div class="lbl">Premium footwear label within the Stylo Group — elevated quality standards</div>
+        </div>
+        <div class="client-stat">
+          <div class="num">Multi-year</div>
+          <div class="lbl">Partnership built on consistent delivery, not just one-off orders</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label">Materials</span>
+      <h2>Materials We Use for Footwear</h2>
+      <p class="section-sub">Different applications need different materials. Our team advises on the right material for your product's requirements — flex, hardness, weight, durability, and finish.</p>
+    </div>
+    <div class="material-detail-grid">
+      <div class="material-detail-card">
+        <span class="mat-tag">TPU</span>
+        <h4>Thermoplastic Polyurethane</h4>
+        <p>The most common sole material for fashion and casual footwear. Excellent abrasion resistance, flexibility, and grip. Ideal for outsoles that need to look good and last. Paintable and customisable in colour and finish.</p>
+      </div>
+      <div class="material-detail-card">
+        <span class="mat-tag">TPE</span>
+        <h4>Thermoplastic Elastomer</h4>
+        <p>Softer and more flexible than TPU — used for cushioned insoles, flexible components, and soles that need a softer shore rating. Very easy to colour-match and process cleanly.</p>
+      </div>
+      <div class="material-detail-card">
+        <span class="mat-tag">PVC</span>
+        <h4>Polyvinyl Chloride</h4>
+        <p>Durable, cost-effective, and widely used in casual and budget footwear soles. Can be compounded to varying degrees of flexibility. Available in a wide colour range including transparent effects.</p>
+      </div>
+      <div class="material-detail-card">
+        <span class="mat-tag">PP / COPP</span>
+        <h4>Polypropylene &amp; Copolymer PP</h4>
+        <p>Used for rigid structural components — heel blanks, counters, and decorative elements that need to hold shape under load. Lightweight, stiff, and easy to finish with paint or chrome-effect treatments.</p>
+      </div>
+      <div class="material-detail-card">
+        <span class="mat-tag">ABS</span>
+        <h4>Acrylonitrile Butadiene Styrene</h4>
+        <p>High-impact rigid material used for heel inserts, toe caps, and structural decorative parts. Takes surface finishes well — ideal for polished or textured decorative components.</p>
+      </div>
+      <div class="material-detail-card">
+        <span class="mat-tag">Custom Compound</span>
+        <h4>Bespoke Compounds</h4>
+        <p>We can blend materials and additives in our in-house compounding facility to achieve specific performance characteristics — softer shore ratings, added grip, UV stability, or colour effects not available off the shelf.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IN-HOUSE ADVANTAGE -->
+<section class="section section-white">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label">Why We're Different</span>
+      <h2>The In-House Advantage for Footwear Brands</h2>
+      <p class="section-sub">Most Pakistani injection moulders buy their moulds from a separate toolmaker and then run production. APPL is different — and that difference matters.</p>
+    </div>
+    <div class="differentiators-grid" style="background:var(--navy); border-radius:var(--radius); padding:40px; gap:20px;">
+      <div class="diff-card">
+        <div class="diff-icon">🔧</div>
+        <h4>Moulds Made Here</h4>
+        <p>We design and fabricate every mould in our own tooling facility. When a design change is needed, we make it — without waiting for an external toolmaker.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🎨</div>
+        <h4>Colour Mixed Here</h4>
+        <p>We compound and mix colours in-house — including custom Pantone matches. No external colour masterbatch delays. Exact match, every batch.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">⚡</div>
+        <h4>Samples Fast</h4>
+        <p>Because tooling, compounding, and production are all under one roof, we can turn a concept into a physical sample faster than any factory that outsources any part of the process.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">✅</div>
+        <h4>QC In-House</h4>
+        <p>Every batch goes through our in-house QC lab — dimensional checks, visual inspection, material testing — before it leaves. No batch ships without sign-off.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🔬</div>
+        <h4>R&amp;D Here Too</h4>
+        <p>Have a new design concept but no technical drawing? Our product development team will work with you from sketch to production-ready design.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🤝</div>
+        <h4>One Relationship</h4>
+        <p>Toolmaker, compounder, moulder, QC — it is all us. One point of contact, one factory, one relationship. No finger-pointing when things need fixing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIFICATIONS -->
+<section class="section section-light">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <span class="section-label">Production Details</span>
+        <h2 style="margin:12px 0 20px;">Order &amp; Production Specifications</h2>
+        <p>Everything you need to know before placing an order. We are transparent about our capabilities and will confirm all details in writing before production begins.</p>
+        <div style="margin-top:24px; background:var(--white); border:1.5px solid var(--border); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow);">
+          <table class="spec-table">
+            <tr><td>Minimum Order Quantity</td><td>5,000 pairs / units per production run</td></tr>
+            <tr><td>Sample Runs</td><td>Available — contact us to discuss volumes and cost</td></tr>
+            <tr><td>Sample Lead Time</td><td>Depends on mould complexity — confirmed at design review</td></tr>
+            <tr><td>Production Lead Time</td><td>Confirmed after mould approval — based on order size</td></tr>
+            <tr><td>Colour</td><td>Any — mixed in-house to your specification</td></tr>
+            <tr><td>Hardness (Shore)</td><td>Customisable — specify your requirement</td></tr>
+            <tr><td>Materials Available</td><td>TPU, TPE, PVC, PP, COPP, ABS, custom compounds</td></tr>
+            <tr><td>Finishes</td><td>Matt, gloss, textured, painted — discuss at design stage</td></tr>
+            <tr><td>Mould Ownership</td><td>Client-owned moulds held at APPL factory</td></tr>
+            <tr><td>QC Documentation</td><td>Available on request</td></tr>
+          </table>
+        </div>
+      </div>
+      <div>
+        <span class="section-label">How to Start</span>
+        <h2 style="margin:12px 0 20px;">From First Contact to First Sample</h2>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h4>Share Your Brief</h4>
+              <p>Send us a sketch, a reference sample, a drawing (DXF, STEP, or PDF), or just a description. WhatsApp is fine — photos of a reference product work well as a starting point.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h4>Design Review</h4>
+              <p>Our footwear engineers review the brief for manufacturability and propose solutions. We come back within 24 hours with a technical assessment and indicative costing.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h4>Mould Development</h4>
+              <p>Once approved, we fabricate the mould in our in-house tooling shop. You are updated throughout and given a timeline before we begin.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <h4>Sample Approval</h4>
+              <p>We produce first-off samples and send them for your approval. We iterate on shape, colour, hardness, or finish until the sample is exactly right.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">5</div>
+            <div class="step-content">
+              <h4>Production &amp; Delivery</h4>
+              <p>Full production run with batch QC at every stage. Delivered to your location in Pakistan or packed for export.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO WE SERVE: FOOTWEAR -->
+<section class="section section-navy">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label section-label--light">Who We Work With</span>
+      <h2 class="text-white">Footwear Clients We Are Looking For</h2>
+      <p style="color:rgba(255,255,255,.65); max-width:580px; margin:16px auto 0;">We work with footwear businesses at every stage — from established brands placing repeat orders to new labels developing their first range.</p>
+    </div>
+    <div class="differentiators-grid">
+      <div class="diff-card">
+        <div class="diff-icon">🏪</div>
+        <h4>Pakistani Footwear Brands</h4>
+        <p>Bata, Service Industries, Servis, Metro Shoes, Hush Puppies PK, and other domestic brands needing a reliable, specification-driven component supplier in Lahore.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">👗</div>
+        <h4>Fashion &amp; Apparel Brands</h4>
+        <p>Khaadi, Alkaram, Sana Safinaz, Gul Ahmed, and other fashion brands launching or expanding footwear ranges who need a manufacturing partner rather than just a commodity supplier.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🌍</div>
+        <h4>Export &amp; International Buyers</h4>
+        <p>Sialkot-based footwear exporters, international buying agents sourcing from Pakistan, and diaspora-owned brands wanting to manufacture in Pakistan. Export packing available.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🆕</div>
+        <h4>New &amp; Independent Labels</h4>
+        <p>Launching a new footwear brand? We are one of the few manufacturers willing to take on bespoke development work for brands that are not yet at volume — because we were built exactly for this.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🏭</div>
+        <h4>Other Footwear Manufacturers</h4>
+        <p>Shoe factories that do not have in-house injection moulding capability and need a reliable outsource partner for soles, heels, or components. We understand your production environment.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🏷️</div>
+        <h4>Private Label Retailers</h4>
+        <p>Retailers launching their own private label footwear who need end-to-end component sourcing and want a supplier capable of custom moulds and small initial runs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-white">
+  <div class="container" style="max-width:800px;">
+    <div class="section-header text-center">
+      <span class="section-label">Common Questions</span>
+      <h2>Footwear Manufacturing FAQ</h2>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:16px;">
+      <div class="cap-card">
+        <h4>Can you match a sole from an existing shoe?</h4>
+        <p>Yes. If you send us a physical sample or a detailed drawing, we can reverse-engineer a mould to replicate it. We will review the sample and advise on the best approach and estimated tooling cost.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Do I own the mould?</h4>
+        <p>Yes — if you commission the mould, you own it. It is held at our factory for production, but it belongs to you. We will confirm this in writing before tooling begins.</p>
+      </div>
+      <div class="cap-card">
+        <h4>What is the minimum order quantity?</h4>
+        <p>5,000 pairs per production run for standard orders. For development runs and first samples, we can discuss smaller quantities. Contact us to talk through your specific situation.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Can you export to the Middle East, UK, or Europe?</h4>
+        <p>Yes. We pack for export and can advise on documentation. Shipping logistics and freight are handled by the client or their freight forwarder — we prepare the goods and paperwork at our end.</p>
+      </div>
+      <div class="cap-card">
+        <h4>How do I send my design to you?</h4>
+        <p>Any format works as a starting point — WhatsApp photos of a reference product, a rough sketch, or a CAD file (DXF, STEP, IGES, or PDF drawing). We will take it from there.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Can you do custom colours including Pantone matches?</h4>
+        <p>Yes. We compound colours in-house. Give us a Pantone reference, a physical colour swatch, or a sample — we will match it. Colour matching is included in our standard process.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-cta">
+  <div class="container text-center">
+    <h2>Ready to start on your next footwear range?</h2>
+    <p>Send us your design brief, a reference sample, or even just a sketch. We will respond within 24 hours with a technical assessment and indicative costing.</p>
+    <div class="cta-actions">
+      <a href="contact.html" class="btn btn-primary btn-large">Request a Sample Quote</a>
+      <a href="https://wa.me/923344381239?text=Hi%2C%20I%20am%20looking%20for%20footwear%20components%20and%20found%20you%20on%20polymers.pk" class="btn btn-whatsapp btn-large" target="_blank">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Your Brief
+      </a>
+    </div>
+    <p class="cta-note">+92 334 4381239 · info@polymers.pk</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo"><span class="logo-mark">⬡</span><span class="logo-text">polymers<span class="logo-dot">.pk</span></span></a>
+      <p>Custom Injection Moulding &amp; Polymer Trading — Lahore, Pakistan.</p>
+      <p class="footer-address">109/13 CM, Quaid-e-Azam Industrial Estate, Lahore</p>
+    </div>
+    <div class="footer-links">
+      <h5>Manufacturing</h5>
+      <ul>
+        <li><a href="footwear.html">Footwear</a></li>
+        <li><a href="automotive.html">Automotive</a></li>
+        <li><a href="fmcg.html">FMCG</a></li>
+        <li><a href="custom-manufacturing.html">Custom</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Services &amp; Company</h5>
+      <ul>
+        <li><a href="engineering-services.html">Engineering Services</a></li>
+        <li><a href="polymer-trading.html">Polymer Trading</a></li>
+        <li><a href="about.html">About APPL</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h5>Get in Touch</h5>
+      <p><a href="tel:+923344381239">+92 334 4381239</a></p>
+      <p><a href="mailto:info@polymers.pk">info@polymers.pk</a></p>
+      <a href="https://wa.me/923344381239" class="btn btn-whatsapp btn-sm" target="_blank">Chat on WhatsApp</a>
+      <div class="footer-memberships"><span class="badge">PCJCCI Member</span><span class="badge">LCCI Member</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container"><p>&copy; 2026 Akhtar Polymers Private Limited · polymers.pk · All rights reserved · <a href="privacy-policy.html" style="color:rgba(255,255,255,.3);">Privacy Policy</a></p></div></div>
+</footer>
+
+<a href="https://wa.me/923344381239?text=Hi%2C%20I%20am%20looking%20for%20footwear%20components%20and%20found%20you%20on%20polymers.pk" class="wa-float" target="_blank" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<script src="script.js"></script>
+</body>
+</html>

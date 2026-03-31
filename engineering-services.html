@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Services — Injection Moulding, Mould Making &amp; R&D | Polymers.pk</title>
+  <meta name="description" content="Full-stack plastic engineering services: injection moulding, in-house mould making, R&amp;D, colour compounding, and quality control. Akhtar Polymers Private Limited, Lahore." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .service-block {
+      display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;
+      padding:48px 0; border-bottom:1px solid var(--border);
+    }
+    .service-block:last-child { border-bottom:none; }
+    .service-block.reverse { direction:rtl; }
+    .service-block.reverse > * { direction:ltr; }
+    .service-num { font-size:4rem; font-weight:800; color:var(--border); line-height:1; margin-bottom:12px; }
+    .service-img-placeholder {
+      background:linear-gradient(135deg,var(--bg2) 0%,var(--border) 100%);
+      border-radius:var(--radius); aspect-ratio:4/3;
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      font-size:3rem; color:var(--text-muted); text-align:center; padding:24px;
+    }
+    .service-img-placeholder p { font-size:.8rem; margin-top:12px; }
+
+    .machine-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .machine-card {
+      background:var(--bg); border:1.5px solid var(--border); border-radius:10px;
+      padding:20px; text-align:center;
+    }
+    .machine-card .machine-num { font-size:1.8rem; font-weight:800; color:var(--navy); }
+    .machine-card .machine-lbl { font-size:.8rem; color:var(--text-muted); margin-top:4px; }
+
+    .spec-table { width:100%; border-collapse:collapse; }
+    .spec-table td { padding:12px 16px; border-bottom:1px solid var(--border); font-size:.9rem; }
+    .spec-table tr:last-child td { border-bottom:none; }
+    .spec-table td:first-child { font-weight:600; color:var(--navy); width:45%; }
+    .spec-table tr:nth-child(even) td { background:var(--bg); }
+
+    .material-row { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .material-pill {
+      background:var(--white); border:1.5px solid var(--border); border-radius:8px; padding:14px 16px;
+    }
+    .material-pill strong { display:block; color:var(--navy); font-size:.9rem; margin-bottom:4px; }
+    .material-pill span { font-size:.78rem; color:var(--text-muted); }
+
+    @media(max-width:1024px){
+      .service-block { grid-template-columns:1fr; gap:24px; }
+      .service-block.reverse { direction:ltr; }
+      .machine-grid { grid-template-columns:repeat(2,1fr); }
+      .material-row { grid-template-columns:repeat(2,1fr); }
+    }
+    @media(max-width:768px){ .material-row { grid-template-columns:1fr 1fr; } }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-mark">⬡</span>
+      <span class="logo-text">polymers<span class="logo-dot">.pk</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="nav-item-dropdown">
+        <button class="nav-parent" aria-haspopup="true">
+          Manufacturing Expertise
+          <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <ul class="nav-dropdown">
+          <li><a href="footwear.html">
+            <span class="nav-dropdown-icon">👟</span>
+            <span class="nav-dropdown-label"><strong>Footwear</strong><span>Soles, heels &amp; components</span></span>
+          </a></li>
+          <li><a href="automotive.html">
+            <span class="nav-dropdown-icon">🚗</span>
+            <span class="nav-dropdown-label"><strong>Automotive</strong><span>Clips, trims &amp; brackets</span></span>
+          </a></li>
+          <li><a href="fmcg.html">
+            <span class="nav-dropdown-icon">🧴</span>
+            <span class="nav-dropdown-label"><strong>FMCG</strong><span>Bottles, caps &amp; packaging</span></span>
+          </a></li>
+          <li><a href="custom-manufacturing.html">
+            <span class="nav-dropdown-icon">⚙️</span>
+            <span class="nav-dropdown-label"><strong>Custom Manufacturing</strong><span>Any bespoke requirement</span></span>
+          </a></li>
+        </ul>
+      </li>
+      <li><a href="engineering-services.html" class="active">Engineering Services</a></li>
+      <li><a href="polymer-trading.html">Polymer Trading</a></li>
+      <li class="nav-item-dropdown align-right">
+        <button class="nav-parent" aria-haspopup="true">
+          More
+          <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <ul class="nav-dropdown">
+          <li><a href="about.html">
+            <span class="nav-dropdown-icon">🏭</span>
+            <span class="nav-dropdown-label"><strong>About APPL</strong><span>Our story &amp; values</span></span>
+          </a></li>
+          <li><a href="privacy-policy.html">
+            <span class="nav-dropdown-icon">🔒</span>
+            <span class="nav-dropdown-label"><strong>Privacy Policy</strong><span>How we handle your data</span></span>
+          </a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>›</span>
+      <span>Engineering Services</span>
+    </div>
+    <span class="section-label">Engineering Services</span>
+    <h1>Plastic Engineering<br>Services</h1>
+    <p>The full stack of plastic manufacturing capability — injection moulding, in-house mould making, R&amp;D and product development, colour compounding, and quality control — all operated under one roof in Lahore.</p>
+    <div style="margin-top:32px; display:flex; gap:14px; flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+      <a href="https://wa.me/923344381239?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20engineering%20services%20at%20polymers.pk" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
+    </div>
+    <div class="hero-trust" style="margin-top:32px;">
+      <span class="trust-item">✓ 50T – 650T machines</span>
+      <span class="trust-item">✓ In-house mould shop</span>
+      <span class="trust-item">✓ R&amp;D &amp; colour lab</span>
+      <span class="trust-item">✓ Full QC before despatch</span>
+    </div>
+  </div>
+</section>
+
+<!-- MACHINE CAPACITY OVERVIEW -->
+<section class="section section-white">
+  <div class="container">
+    <span class="section-label">Production Capacity</span>
+    <h2 style="margin:12px 0 32px;">Machine Fleet &amp; Capabilities</h2>
+    <div class="machine-grid">
+      <div class="machine-card"><div class="machine-num">50T – 650T</div><div class="machine-lbl">Clamping force range</div></div>
+      <div class="machine-card"><div class="machine-num">1g – 2kg</div><div class="machine-lbl">Shot weight range</div></div>
+      <div class="machine-card"><div class="machine-num">±0.1mm</div><div class="machine-lbl">Standard tolerance</div></div>
+      <div class="machine-card"><div class="machine-num">Multi</div><div class="machine-lbl">-cavity tooling capability</div></div>
+      <div class="machine-card"><div class="machine-num">24h</div><div class="machine-lbl">Quote response time</div></div>
+      <div class="machine-card"><div class="machine-num">100%</div><div class="machine-lbl">QC before despatch</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES: DEEP DIVES -->
+<section class="section section-light">
+  <div class="container">
+    <span class="section-label">Core Services</span>
+    <h2 style="margin:12px 0 48px;">What We Do</h2>
+
+    <div class="service-block">
+      <div>
+        <div class="service-num">01</div>
+        <h2>Injection Moulding</h2>
+        <p>Injection moulding is APPL's primary manufacturing process. Molten polymer is injected under high pressure into a precision steel mould, cooled, and ejected as a finished part — in seconds. The process is capable of extraordinary dimensional consistency, complex geometries, and the surface quality that consumer-facing and engineering applications demand.</p>
+        <p style="margin-top:14px;">Our machine fleet spans 50T to 650T clamping force, covering everything from small precision components to large structural parts. Settings are locked and recorded for approved production parts, ensuring that repeat orders produce identical parts to the first approved sample.</p>
+        <p style="margin-top:14px;">We run single-cavity and multi-cavity tools, process a wide range of engineering polymers, and can accommodate insert moulding (brass inserts, metal components) and overmoulding (two-material parts) for appropriate applications.</p>
+        <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag">50T – 650T</span><span class="tag">Single &amp; multi-cavity</span>
+          <span class="tag">Insert moulding</span><span class="tag">Overmoulding</span>
+        </div>
+      </div>
+      <div><div class="service-img-placeholder"><div>🏭</div><p>Injection moulding / production floor<br><em style="font-size:.7rem;">Replace with real photo</em></p></div></div>
+    </div>
+
+    <div class="service-block reverse">
+      <div>
+        <div class="service-num">02</div>
+        <h2>In-House Mould Making</h2>
+        <p>Most injection moulders in Pakistan outsource tooling and pass the lead time and quality risk to their clients. APPL's in-house mould shop is a fundamental competitive advantage: we control the quality, lead time, and cost of tooling from the first cut of steel to final trial.</p>
+        <p style="margin-top:14px;">Our mould design process begins with a DFM review — checking your part geometry for wall thickness uniformity, draft angles, undercuts requiring side-actions, gate location, and cooling circuit design. Changes made at design stage are free. Changes after steel is cut are not.</p>
+        <p style="margin-top:14px;">Tooling types: single-cavity prototype moulds, multi-cavity production moulds (up to 16 cavity for small components), family moulds, and hot-runner moulds for high-volume applications requiring zero runner waste.</p>
+        <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag">DFM review included</span><span class="tag">Single to 16-cavity</span>
+          <span class="tag">Hot runner capability</span><span class="tag">Mould ownership — yours</span>
+        </div>
+      </div>
+      <div><div class="service-img-placeholder"><div>🔧</div><p>Mould shop / CNC machining<br><em style="font-size:.7rem;">Replace with real photo</em></p></div></div>
+    </div>
+
+    <div class="service-block">
+      <div>
+        <div class="service-num">03</div>
+        <h2>R&amp;D &amp; Product Development</h2>
+        <p>Many clients come to us not with a finished design, but with a problem to solve or a product to create. Our R&amp;D capability allows us to work from brief to production — supporting new product development projects where the part needs to be engineered from scratch.</p>
+        <p style="margin-top:14px;">R&amp;D projects begin with an application review: understanding what the part needs to do, what forces and environments it will be subjected to, how it connects to other components, and the appearance and cost requirements. From this, we specify material, design the geometry, model it in 3D, review it with you, and then move to tooling and first samples.</p>
+        <p style="margin-top:14px;">We also support import substitution — replacing a part currently sourced internationally with a locally manufactured equivalent. We can work from the imported sample alone: measuring, modelling, advising on material match, and producing local samples for your evaluation.</p>
+        <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag">Brief-to-production</span><span class="tag">3D modelling</span>
+          <span class="tag">Material specification</span><span class="tag">Import substitution</span>
+        </div>
+      </div>
+      <div><div class="service-img-placeholder"><div>🔬</div><p>R&amp;D lab / product development<br><em style="font-size:.7rem;">Replace with real photo</em></p></div></div>
+    </div>
+
+    <div class="service-block reverse">
+      <div>
+        <div class="service-num">04</div>
+        <h2>Colour Compounding</h2>
+        <p>We compound masterbatch colour on-site, meaning we control the formulation, consistency, and repeatability of every colour we produce. We match to Pantone references, RAL codes, NCS standards, and physical colour chips.</p>
+        <p style="margin-top:14px;">When you approve a colour at the sample stage, we retain a chip from that approved batch as the reference standard. Every subsequent production run is colour-checked against that reference before despatch — ensuring batch-to-batch colour consistency across repeat orders placed months apart.</p>
+        <p style="margin-top:14px;">Beyond standard colours, we develop functional compounds: UV-stabilised grades for outdoor applications, flame-retardant grades for electrical components, rubber-toughened grades for improved impact resistance, and glass-filled grades for enhanced stiffness.</p>
+        <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag">Pantone / RAL matching</span><span class="tag">Physical chip matching</span>
+          <span class="tag">UV-stable grades</span><span class="tag">FR &amp; GF compounds</span>
+        </div>
+      </div>
+      <div><div class="service-img-placeholder"><div>🎨</div><p>Colour lab / masterbatch compounding<br><em style="font-size:.7rem;">Replace with real photo</em></p></div></div>
+    </div>
+
+    <div class="service-block">
+      <div>
+        <div class="service-num">05</div>
+        <h2>Quality Control</h2>
+        <p>Our QC process is integrated into production, not a final inspection checkbox. In-process checks are conducted at regular intervals during every production run, and critical dimensions are verified against approved drawing tolerances before any batch is cleared for packing.</p>
+        <p style="margin-top:14px;">Our on-site QC lab performs dimensional inspection using calibrated gauging equipment, hardness testing using Shore durometers, visual inspection against approved appearance standards, and material verification using certified supplier data.</p>
+        <p style="margin-top:14px;">Every approved production part has a locked process parameter sheet. When a repeat order is run, the same parameters are reloaded — ensuring moulding conditions are identical to those that produced the approved first article. Consistency is engineered in, not left to chance.</p>
+        <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag">Dimensional inspection</span><span class="tag">Hardness testing</span>
+          <span class="tag">Visual QC</span><span class="tag">Batch traceability</span><span class="tag">Material certs</span>
+        </div>
+      </div>
+      <div><div class="service-img-placeholder"><div>🔍</div><p>QC lab / inspection<br><em style="font-size:.7rem;">Replace with real photo</em></p></div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIALS PROCESSED -->
+<section class="section" style="background:var(--navy);">
+  <div class="container">
+    <span class="section-label" style="color:rgba(255,255,255,.5);">Materials</span>
+    <h2 style="color:var(--white); margin:12px 0 32px;">Polymers We Process</h2>
+    <div class="material-row">
+      <div class="material-pill"><strong>PP</strong><span>Polypropylene — standard, copolymer, glass-filled</span></div>
+      <div class="material-pill"><strong>HDPE</strong><span>High Density Polyethylene — bottles, containers</span></div>
+      <div class="material-pill"><strong>LDPE</strong><span>Low Density Polyethylene — flexible applications</span></div>
+      <div class="material-pill"><strong>ABS</strong><span>Acrylonitrile Butadiene Styrene — standard &amp; FR grades</span></div>
+      <div class="material-pill"><strong>ABS+PC</strong><span>ABS/Polycarbonate blend — enhanced heat &amp; impact</span></div>
+      <div class="material-pill"><strong>PA6 / PA66</strong><span>Nylon — standard &amp; glass-filled grades</span></div>
+      <div class="material-pill"><strong>POM</strong><span>Acetal — precision moving parts, low friction</span></div>
+      <div class="material-pill"><strong>PVC</strong><span>Polyvinyl Chloride — rigid &amp; flexible grades</span></div>
+      <div class="material-pill"><strong>PC</strong><span>Polycarbonate — optical clarity, impact resistance</span></div>
+      <div class="material-pill"><strong>HIPS</strong><span>High Impact Polystyrene — packaging &amp; display</span></div>
+      <div class="material-pill"><strong>TPE / TPU</strong><span>Thermoplastic elastomers — soft-touch &amp; flexible</span></div>
+      <div class="material-pill"><strong>Custom Blends</strong><span>UV-stable, FR, rubber-toughened, GF — in-house compounded</span></div>
+    </div>
+    <p style="margin-top:24px; color:rgba(255,255,255,.5); font-size:.875rem;">Don't see your material? Contact us — we process a wide range of engineering and specialty polymers.</p>
+  </div>
+</section>
+
+<!-- PROCESS FLOW -->
+<section class="section section-white">
+  <div class="container" style="max-width:760px;">
+    <span class="section-label">How We Work</span>
+    <h2 style="margin:12px 0 32px;">The APPL Production Process</h2>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <div class="step-body">
+          <h4>Enquiry &amp; Technical Review</h4>
+          <p>Send us your drawing, CAD file, sample, or brief. Our engineering team reviews the part within 24 hours and responds with a quotation or specific DFM questions. Engineers review enquiries directly — not a sales layer.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <div class="step-body">
+          <h4>Quotation &amp; DFM Report</h4>
+          <p>Our quotation covers mould cost, per-part production price, lead times, and any DFM notes on the design. If the design has issues that would affect part quality or mould life, we flag them before you commit to tooling.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <div class="step-body">
+          <h4>Mould Design &amp; Approval</h4>
+          <p>On order confirmation, mould design begins. We share the mould layout with you for approval before machining — giving you a final checkpoint on cavity layout, gate location, cooling arrangement, and ejection system.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <div class="step-body">
+          <h4>Tooling &amp; Trials</h4>
+          <p>The mould is machined in our workshop. Initial trials verify fill, cooling, and ejection before first samples are produced. Any mould corrections are implemented in-house — rapidly, without third-party delay.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">05</div>
+        <div class="step-body">
+          <h4>First Article Samples</h4>
+          <p>First article samples are dimensionally checked and presented with a report. You evaluate fit, function, and appearance — approve for production or request modifications. We iterate until specification is met.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">06</div>
+        <div class="step-body">
+          <h4>Production &amp; QC</h4>
+          <p>Production runs against locked parameters. In-process QC at intervals. Critical dimensions verified before packing. Parts despatched with any requested documentation — delivery note, material certificate, dimensional report.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">07</div>
+        <div class="step-body">
+          <h4>Mould Storage &amp; Repeat Supply</h4>
+          <p>Your mould is stored and maintained at APPL between orders. Repeat orders are processed against the same locked parameters — ensuring the 10,000th part matches the first approved sample.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS TABLE -->
+<section class="section section-light">
+  <div class="container" style="max-width:720px;">
+    <span class="section-label">Technical Reference</span>
+    <h2 style="margin:12px 0 24px;">Full Capability Specifications</h2>
+    <table class="spec-table">
+      <tbody>
+        <tr><td>Process</td><td>Thermoplastic injection moulding</td></tr>
+        <tr><td>Machine tonnage range</td><td>50T – 650T clamping force</td></tr>
+        <tr><td>Shot weight range</td><td>1 g – 2,000 g per cycle</td></tr>
+        <tr><td>Standard tolerance</td><td>±0.1 mm on critical features</td></tr>
+        <tr><td>Achievable tolerance</td><td>±0.05 mm on small, simple features</td></tr>
+        <tr><td>Wall thickness range</td><td>0.8 mm – 10 mm</td></tr>
+        <tr><td>Mould types</td><td>Single cavity, multi-cavity, family, hot runner, insert mould</td></tr>
+        <tr><td>Maximum cavitation</td><td>16 cavities (small packaging components)</td></tr>
+        <tr><td>Surface finish options</td><td>As-moulded, polished (SPI A1–D3), textured (VDI 3400), custom grain</td></tr>
+        <tr><td>Colour</td><td>Any — in-house masterbatch; Pantone / RAL / chip matching</td></tr>
+        <tr><td>Secondary operations</td><td>Drilling, tapping, assembly, pad printing, ultrasonic welding</td></tr>
+        <tr><td>QC equipment</td><td>Calibrated gauges, Shore durometers, visual inspection standards</td></tr>
+        <tr><td>Documentation</td><td>Dimensional reports, material certificates, batch traceability</td></tr>
+        <tr><td>Minimum order qty</td><td>500 pcs (sample) / 5,000 pcs (production)</td></tr>
+        <tr><td>Sample lead time</td><td>3–7 weeks from mould order (complexity dependent)</td></tr>
+        <tr><td>Production lead time</td><td>1–3 weeks (existing approved mould)</td></tr>
+        <tr><td>Quote turnaround</td><td>Within 24 hours of complete enquiry</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section">
+  <div class="container" style="text-align:center; max-width:620px;">
+    <span class="section-label">Get Started</span>
+    <h2 style="margin:12px 0 16px; color:var(--navy);">Ready to Discuss Your Engineering Project?</h2>
+    <p>Send us your drawing, sample, or brief — or just describe what you need. We review it and respond within 24 hours with a clear quote and any questions needed before tooling begins.</p>
+    <div style="margin-top:32px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-primary">Submit an Enquiry</a>
+      <a href="https://wa.me/923344381239?text=Hi%2C%20I%20would%20like%20to%20discuss%20an%20engineering%20services%20project%20with%20APPL" class="btn btn-whatsapp" target="_blank">Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo" style="margin-bottom:16px; display:inline-flex;">
+        <span class="logo-mark">⬡</span>
+        <span class="logo-text" style="color:var(--white);">polymers<span class="logo-dot">.pk</span></span>
+      </a>
+      <p>Akhtar Polymers Private Limited — injection moulding and polymer trading from Lahore, Pakistan.</p>
+      <p style="margin-top:8px; font-size:.8rem;">Kot Lakhpat Industrial Estate, Lahore</p>
+    </div>
+    <div class="footer-links">
+      <h5>Manufacturing</h5>
+      <ul>
+        <li><a href="footwear.html">Footwear</a></li>
+        <li><a href="automotive.html">Automotive</a></li>
+        <li><a href="fmcg.html">FMCG</a></li>
+        <li><a href="custom-manufacturing.html">Custom</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Services &amp; Company</h5>
+      <ul>
+        <li><a href="engineering-services.html">Engineering Services</a></li>
+        <li><a href="polymer-trading.html">Polymer Trading</a></li>
+        <li><a href="about.html">About APPL</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h5>Get in Touch</h5>
+      <p><a href="tel:+923344381239">+92 334 4381239</a></p>
+      <p><a href="mailto:info@polymers.pk">info@polymers.pk</a></p>
+      <a href="https://wa.me/923344381239" class="btn btn-whatsapp btn-sm" target="_blank">Chat on WhatsApp</a>
+      <div class="footer-memberships"><span class="badge">PCJCCI Member</span><span class="badge">LCCI Member</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container"><p>&copy; 2026 Akhtar Polymers Private Limited · polymers.pk · All rights reserved · <a href="privacy-policy.html" style="color:rgba(255,255,255,.3);">Privacy Policy</a></p></div></div>
+</footer>
+
+<a href="https://wa.me/923344381239?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20engineering%20services%20at%20polymers.pk" class="wa-float" target="_blank" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<script src="script.js"></script>
+</body>
+</html>
